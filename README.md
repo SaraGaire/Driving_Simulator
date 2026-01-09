@@ -1,8 +1,6 @@
 # Lara — Self-Driving Simulator
 
 **Lara** is a self-driving car simulation project that combines a physical Arduino-based vehicle with a modern, real-time web dashboard inspired by in-car systems.  
-The project focuses on perception, control logic, and human-machine interface design rather than full autonomy.
-
 ---
 
 ## Overview
@@ -19,11 +17,8 @@ The system is split into two main parts:
    - Live vehicle simulation
    - Speed, signal, and driving state display
    - Interactive map with routing, distance, and ETA
-   - Tesla-inspired split-screen layout
    - Scenario control and telemetry tuning
-
-This approach allows hardware logic and software visualization to evolve independently while remaining conceptually connected.
-
+     
 ---
 
 ## Features
@@ -88,15 +83,7 @@ Driving_Simulator/
 
 ---
 
-## Documentation
-
-A detailed project report is available in PDF format:
-
-```
-docs/project_report.pdf
-```
-
-The report includes:
+The manual includes:
 - Problem statement and objectives
 - Hardware design and wiring explanation
 - Control logic and algorithms
@@ -141,27 +128,11 @@ http://localhost:3000
    - TB6612FNG motor driver to digital + PWM pins
 3. Upload to Arduino Uno
 4. Place the vehicle on a two-lane track with clear road boundaries
-
-The Arduino logic runs independently of the dashboard but mirrors the same driving principles.
-
----
-
-## Design Philosophy
-
-- **Clarity over complexity**  
-  Only essential information is shown during driving.
-
-- **Human-centered UI**  
-  Inspired by real automotive dashboards rather than generic web layouts.
-
-- **Separation of concerns**  
-  Control logic, perception, and visualization are modular and replaceable.
-
+   
 ---
 
 ## Limitations
 
-- The dashboard simulates vehicle behavior and is not directly wired to the physical car.
 - Traffic signal detection is scenario-based, not vision-based.
 - Navigation assumes typical driving conditions and does not account for live traffic.
 
