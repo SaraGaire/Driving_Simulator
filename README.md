@@ -1,4 +1,4 @@
-# Lara — Self-Driving Simulator
+# Lara - Self-Driving Simulator
 
 **Lara** is a self-driving car simulation project that combines a physical Arduino-based vehicle with a modern, real-time web dashboard inspired by in-car systems.  
 ---
